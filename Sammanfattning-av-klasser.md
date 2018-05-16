@@ -34,30 +34,31 @@ Används för att hämta den senaste uppdateringen av onlinefilen som kan inneh�
 * **Titel**: Presenterar en enskild växt med dess egenskaper och text (OBS URL)
 * **Indata/Intent från Browse**: lista på aktuella växter som behövs för att kunna swipa till nästa/föregående växt i aktiviteten
 * **Beskrivning**: \
-•	Hanterar tre menyer, drawmenu, topmeny och floating menu
-•	Visa information om växt
-•	Hantera in- och utzooming av bild
-•	Hantera swipning både i normalvy och i inzoomat läge
-•	Hanterar öppning av map_activity
-•	Låter användaren redigera växtens beskrivning, privat kommentar eller rapportera fel info om växt
+•	Hanterar tre menyer, drawmenu, topmeny och floating menu\
+•	Visa information om växt\
+•	Hantera in- och utzooming av bild\
+•	Hantera swipning både i normalvy och i inzoomat läge\
+•	Hanterar öppning av map_activity\
+•	Låter användaren redigera växtens beskrivning, privat kommentar eller rapportera fel info om växt\
 •	Låta användaren redigera ”antal kronblad” och automatisk laddar upp en uppdaterad version av onlinefilen på servern
 
 ### SettingsActivity.java
 * **Titel**: Hanterar Inställningar som kan göras av användare i appen
 Alla inställningar lagras med sharedPreferences under settingsData
 * **In- och utdata**: \
-•	kol_change, Om ändring har skett i "antal kolumner" eller "visa scrollbar" ska detta skickas med när aktiviteten avslutas
+•	kol_change, Om ändring har skett i "antal kolumner" eller "visa scrollbar" ska detta skickas med när aktiviteten avslutas\
 •	fromBrowse, Hanterar om användaren kommer från browseactivity, i så fall begränsas inställningar. Detta gjordes pga att det blev krångel när användaren kommer tillbaka till browse och användaren hade redan filterarat i listan som ska visas
-* **Hanterar inställningar**: 
-•	hoppa till vald region, lagras i String, "jump_to_region_position" och "jump_to_region" 
-•	hoppa till aktuell månad, lagras i boolean, "jump_to_month" 
-•	visa scrollbar, lagras i boolean, "scroll" 
-•	Antal kolumner, lagras i int, "antalkolumner" 
-•	sökalternativ, lagras i booleon, "swe", "lat", "alt" och "fam" 
-•	googlekonto inloggning, användarnamnet lagras i "inloggad"
-TabsPagerAdapter.java & PageFragment.java
-Titel: Hanterar antal och titel på flikar under Info/TabLayoutActivity. 
-TabLayoutActivity.java
-Titel: Var ursprungligen InfoActivity  
-Beskrivning: Skapar nödvändiga flikar med med TabsPagerAdapter och PageFragment. Hanterar design och interaktion på flikarna och alla flikarnas innehåll. Innehåller en utkommenterad flik ”röstning”, där användare kunde rösta på vad de ville se för uppdateringar i framtiden.
+* **Hanterar inställningar**: \
+•	hoppa till vald region, lagras i String, "jump_to_region_position" och "jump_to_region" \
+•	hoppa till aktuell månad, lagras i boolean, "jump_to_month" \
+•	visa scrollbar, lagras i boolean, "scroll" \
+•	Antal kolumner, lagras i int, "antalkolumner" \
+•	sökalternativ, lagras i booleon, "swe", "lat", "alt" och "fam" \
+•	googlekonto inloggning, användarnamnet lagras i "inloggad"\
+
+### TabsPagerAdapter.java & PageFragment.java
+* **Titel**: Hanterar antal och titel på flikar under Info/TabLayoutActivity. 
+### TabLayoutActivity.java
+* **Titel**: Var ursprungligen InfoActivity  
+* **Beskrivning**: Skapar nödvändiga flikar med med TabsPagerAdapter och PageFragment. Hanterar design och interaktion på flikarna och alla flikarnas innehåll. Innehåller en utkommenterad flik ”röstning”, där användare kunde rösta på vad de ville se för uppdateringar i framtiden.
 
