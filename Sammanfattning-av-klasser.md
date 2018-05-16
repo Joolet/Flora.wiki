@@ -9,19 +9,21 @@ Samt behöver bildens storlek och kvalité ändras. Storleken för att layoutens
 * Titel: Hanterar bläddrings-/favorit-vyn med presentering, filtrering, sortering och sökning av växter
 * Indata/Intent från MainActivity: Visa favoriter, Uppdatera växter
 * Beskrivning:
-•	Skapar en lista av flowerobjekt utifrån en lokal txtfil. 
-•	Uppdaterar därefter flowerlist utifrån onlinefilen, om den nu har kommit något online.
-•	Läser in de olika visningsalternativen från settings och tilllämpar dessa.
-•	Hanterar knapptryckning från navigationdrawer-menyn.
-•	Hanterar toppmenyn som innehåller sökning, sortering och de fyra filteralternativen
-•	RefineList() metoden sköter filtrering och sortering av växter och sparar listan alltid i listan refinedList
-•	Hanterar automatisk filtrering och ikryssning av både nuvarande månad och vald region
-•	Startar floweractivity vid val av växt och skickar med aktuell blomlista för att kunna swipa mellan växterna
-DownloadTask.java
-Titel: Laddar ner fil från server
-Inparameter: url
-Beskrivning: Används för att hämta den senaste uppdateringen av onlinefilen som kan innehålla ny information om en eller flera växter
-Flower.java
+ Skapar en lista av flowerobjekt utifrån en lokal txtfil.
+ Uppdaterar därefter flowerlist utifrån onlinefilen, om den nu har kommit något online.
+ Läser in de olika visningsalternativen från settings och tilllämpar dessa.
+ Hanterar knapptryckning från navigationdrawer-menyn.
+ Hanterar toppmenyn som innehåller sökning, sortering och de fyra filteralternativen
+ RefineList() metoden sköter filtrering och sortering av växter och sparar listan alltid i listan refinedList
+ Hanterar automatisk filtrering och ikryssning av både nuvarande månad och vald region
+ Startar floweractivity vid val av växt och skickar med aktuell blomlista för att kunna swipa mellan växterna
+
+### DownloadTask.java
+* Titel: Laddar ner fil från server
+* Inparameter: url
+* Beskrivning: Används för att hämta den senaste uppdateringen av onlinefilen som kan innehålla ny information om en eller flera växter
+
+### Flower.java
 Titel: Get/Set Class, innehållande all information om en växt
 Inparametrar: 13 st, alla kolumner som finns med i databasfilen skickas in här från Browse.java
 Delar: Instansvariabler, constructor, Set & Getmetoder, därav metoden getMonth som omvandlar månaders HEXtal till läsbar text
