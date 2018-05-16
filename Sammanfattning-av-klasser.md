@@ -2,21 +2,21 @@
 ### Adapter\ ImageAdapter.java
 * **Titel**: Vertyg som publicerar en växts bild och namn i gridview-layouten i Browse
 * **Inparametrar**: context, växtens bild-id, namnet på växten
-* **Beskrivning**: Beroende på skärmupplösning och antal kolumner som ska visas behövs olika textstorlekar och ev. kapning av växtnamn ske. 
+* **Beskrivning**: \
+Beroende på skärmupplösning och antal kolumner som ska visas behövs olika textstorlekar och ev. kapning av växtnamn ske. \
 Samt behöver bildens storlek och kvalité ändras. Storleken för att layoutens skull och kvalité för att underlätta cpu-prestatnda
 
 ### Browse.java
 * **Titel**: Hanterar bläddrings-/favorit-vyn med presentering, filtrering, sortering och sökning av växter
 * **Indata/Intent från MainActivity**: Visa favoriter, Uppdatera växter
-* **Beskrivning**:
-
-Skapar en lista av flowerobjekt utifrån en lokal txtfil. 
-Uppdaterar därefter flowerlist utifrån onlinefilen, om den nu har kommit något online.
- Läser in de olika visningsalternativen från settings och tilllämpar dessa.
- Hanterar knapptryckning från navigationdrawer-menyn.
- Hanterar toppmenyn som innehåller sökning, sortering och de fyra filteralternativen
- RefineList() metoden sköter filtrering och sortering av växter och sparar listan alltid i listan refinedList
- Hanterar automatisk filtrering och ikryssning av både nuvarande månad och vald region
+* **Beskrivning**: \
+Skapar en lista av flowerobjekt utifrån en lokal txtfil.\
+Uppdaterar därefter flowerlist utifrån onlinefilen, om den nu har kommit något online.\
+ Läser in de olika visningsalternativen från settings och tilllämpar dessa.\
+ Hanterar knapptryckning från navigationdrawer-menyn.\
+ Hanterar toppmenyn som innehåller sökning, sortering och de fyra filteralternativen\
+ RefineList() metoden sköter filtrering och sortering av växter och sparar listan alltid i listan refinedList\
+ Hanterar automatisk filtrering och ikryssning av både nuvarande månad och vald region\
  Startar floweractivity vid val av växt och skickar med aktuell blomlista för att kunna swipa mellan växterna
 
 ### DownloadTask.java
