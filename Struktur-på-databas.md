@@ -6,7 +6,7 @@ Utöver denna databas så måste strings.xml innehålla alla tillgängliga regio
 
 ### Kolumner:
 •	**Namn**: Växtens vanligaste namn \
-•	**Bild_id**: Unikt namn till varje bild\
+•	**Bild_id**: Unikt namn till varje växt\
 •	**Färger**: Blommans färger, särskiljs med mellanslag\
 •	**Alternativa namn**: Andra namn växten har, särskiljs med kommatecken\
 •	**Latinska namn**: Simplifierat latinskt namn, visar bara ett namn (hela strängen) \
@@ -17,4 +17,4 @@ Utöver denna databas så måste strings.xml innehålla alla tillgängliga regio
 •	**Blomstertid**: Vilka månader växten blommar (om alls), särskiljs med mellanslag, skrivs i HEX\
 •	**Kategorier**: Liknande växter eller kategorier som finns. Begränsat till max tre stycken  \
 •	**Beskrivning**: Annan information om växt, redigerbar för användare, tecknet ”#” kan användas för att köra in ett ”enter” i texten \
-•	**Kronblad**: Antal kronblad växten har. 0 = Saknar/syns ej, 1 = Varierar, 3 = tom 3 st, 4 = 4, 5 = 5, 6 = from 6 st, 9 = asymmetrisk/annat, ”no” indikerar att data ej finns  redigerbar för användare
+•	**Kronblad**: Antal kronblad växten har. 0 = Saknar/syns ej, 1 = Varierar, 3 = tom 3 st, 4 = 4, 5 = 5, 6 = from 6 st, 9 = asymmetrisk/annat, ”no” indikerar att data ej finns --> redigerbar för användare
