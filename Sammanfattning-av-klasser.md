@@ -1,10 +1,10 @@
 
-### Adapter\ ImageAdapter.java
+### ImageAdapter.java
 * **Titel**: Vertyg som publicerar en växts bild och namn i gridview-layouten i Browse
 * **Inparametrar**: context, växtens bild-id, namnet på växten
 * **Beskrivning**: \
 Beroende på skärmupplösning och antal kolumner som ska visas behövs olika textstorlekar och ev. kapning av växtnamn ske. \
-Samt behöver bildens storlek och kvalité ändras. Storleken för att layoutens skull och kvalité för att underlätta cpu-prestatnda
+Samt behöver bildens storlek och kvalité ändras. Storleken för att layoutens skull och kvalité för att underlätta cpu-prestanda
 
 ### Browse.java
 * **Titel**: Hanterar bläddrings-/favorit-vyn med presentering, filtrering, sortering och sökning av växter
