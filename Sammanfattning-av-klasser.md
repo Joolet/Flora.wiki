@@ -10,28 +10,30 @@ Samt behöver bildens storlek och kvalité ändras. Storleken för att layoutens
 * **Titel**: Hanterar bläddrings-/favorit-vyn med presentering, filtrering, sortering och sökning av växter
 * **Indata/Intent från MainActivity**: Visa favoriter, Uppdatera växter
 * **Beskrivning**: \
-Skapar en lista av flowerobjekt utifrån en lokal txtfil.\
-Uppdaterar därefter flowerlist utifrån onlinefilen, om den nu har kommit något online.\
- Läser in de olika visningsalternativen från settings och tilllämpar dessa.\
- Hanterar knapptryckning från navigationdrawer-menyn.\
- Hanterar toppmenyn som innehåller sökning, sortering och de fyra filteralternativen\
- RefineList() metoden sköter filtrering och sortering av växter och sparar listan alltid i listan refinedList\
- Hanterar automatisk filtrering och ikryssning av både nuvarande månad och vald region\
- Startar floweractivity vid val av växt och skickar med aktuell blomlista för att kunna swipa mellan växterna
+•Skapar en lista av flowerobjekt utifrån en lokal txtfil.\
+•Uppdaterar därefter flowerlist utifrån onlinefilen, om den nu har kommit något online.\
+ •Läser in de olika visningsalternativen från settings och tilllämpar dessa.\
+ •Hanterar knapptryckning från navigationdrawer-menyn.\
+ •Hanterar toppmenyn som innehåller sökning, sortering och de fyra filteralternativen\
+ •RefineList() metoden sköter filtrering och sortering av växter och sparar listan alltid i listan refinedList\
+ •Hanterar automatisk filtrering och ikryssning av både nuvarande månad och vald region\
+ •Startar floweractivity vid val av växt och skickar med aktuell blomlista för att kunna swipa mellan växterna
 
 ### DownloadTask.java
-* Titel: Laddar ner fil från server
-* Inparameter: url
-* Beskrivning: Används för att hämta den senaste uppdateringen av onlinefilen som kan innehålla ny information om en eller flera växter
+* **Titel**: Laddar ner fil från server
+* **Inparameter**: url
+* **Beskrivning**: \
+Används för att hämta den senaste uppdateringen av onlinefilen som kan innehålla ny information om en eller flera växter
 
 ### Flower.java
-Titel: Get/Set Class, innehållande all information om en växt
-Inparametrar: 13 st, alla kolumner som finns med i databasfilen skickas in här från Browse.java
-Delar: Instansvariabler, constructor, Set & Getmetoder, därav metoden getMonth som omvandlar månaders HEXtal till läsbar text
-FlowerActivity.java
-Titel: Presenterar en enskild växt med dess egenskaper och text (OBS URL)
-Indata/Intent från Browse: lista på aktuella växter som behövs för att kunna swipa till nästa/föregående växt i aktiviteten
-Beskrivning: 
+* **Titel**: Get/Set Class, innehållande all information om en växt
+* **Inparametrar**: 13 st, alla kolumner som finns med i databasfilen skickas in här från Browse.java
+* **Delar**: Instansvariabler, constructor, Set & Getmetoder, därav metoden getMonth som omvandlar månaders HEXtal till läsbar text
+
+### FlowerActivity.java
+* **Titel**: Presenterar en enskild växt med dess egenskaper och text (OBS URL)
+* **Indata/Intent från Browse**: lista på aktuella växter som behövs för att kunna swipa till nästa/föregående växt i aktiviteten
+* **Beskrivning**: \
 •	Hanterar tre menyer, drawmenu, topmeny och floating menu
 •	Visa information om växt
 •	Hantera in- och utzooming av bild
@@ -39,13 +41,14 @@ Beskrivning:
 •	Hanterar öppning av map_activity
 •	Låter användaren redigera växtens beskrivning, privat kommentar eller rapportera fel info om växt
 •	Låta användaren redigera ”antal kronblad” och automatisk laddar upp en uppdaterad version av onlinefilen på servern
-SettingsActivity.java
-Titel: Hanterar Inställningar som kan göras av användare i appen
+
+### SettingsActivity.java
+* **Titel**: Hanterar Inställningar som kan göras av användare i appen
 Alla inställningar lagras med sharedPreferences under settingsData
-In- och utdata: 
+* **In- och utdata**: \
 •	kol_change, Om ändring har skett i "antal kolumner" eller "visa scrollbar" ska detta skickas med när aktiviteten avslutas
 •	fromBrowse, Hanterar om användaren kommer från browseactivity, i så fall begränsas inställningar. Detta gjordes pga att det blev krångel när användaren kommer tillbaka till browse och användaren hade redan filterarat i listan som ska visas
-Hanterar inställningar: 
+* **Hanterar inställningar**: 
 •	hoppa till vald region, lagras i String, "jump_to_region_position" och "jump_to_region" 
 •	hoppa till aktuell månad, lagras i boolean, "jump_to_month" 
 •	visa scrollbar, lagras i boolean, "scroll" 
