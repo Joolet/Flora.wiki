@@ -1,1 +1,1 @@
-Welcome to the Flora wiki!
+Hela projektet startade i privat syfte
