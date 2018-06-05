@@ -1,2 +1,0 @@
-Hela projektet startade i privat syfte våren 2016, för att lära mig mer om programmering, gui och såklart svenska växter.
-Efter ett par månader inser jag att min privata växtapp kunde vara till nytta för andra personer som också vill identifiera vilda växter i naturen. Sensommaren 2016 efter 6 månaders arbete släpps version 1.0 på Google Play butiken. Sedan dess har det varit hårt slit med att utöka databasen till över 500 växter och implementering av nya funktioner.  
