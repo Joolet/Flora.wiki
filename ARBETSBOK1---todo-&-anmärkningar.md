@@ -1,6 +1,7 @@
 ## Nästa gång:																									
 * Kommentera/rensa projekt																									
-* github?																									
+* Länka varje växt till artdatabasen
+* byt ut bakgrund...																									
 																									
 ## Framöver:																									
 * *vad händer om man filterar, för ett filter i taget? Kan man ha fler filter då?							svar: ja, fungerande kod finns i browse																		
