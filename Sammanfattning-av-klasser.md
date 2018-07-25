@@ -42,12 +42,21 @@ Används för att hämta den senaste uppdateringen av onlinefilen som kan inneh�
 •	Låter användaren redigera växtens beskrivning, privat kommentar eller rapportera fel info om växt\
 •	Låta användaren redigera ”antal kronblad” och automatisk laddar upp en uppdaterad version av onlinefilen på servern
 
+### QuizMenu.java
+* **Titel**: Hanterar val av quiz, samt start av quiz
+* **Beskrivning**: \
+•	Läser in txt-filen\
+•	Skapar fyra spinners med valmöjligheter\
+•	En kategori/familj/favoriter måste innehålla minst fyra växter\
+•	Beroende på val av quiztyp startar klassen QuizActivty eller QuizPic. In skickas användarens val.
+
 ### SettingsActivity.java
 * **Titel**: Hanterar Inställningar som kan göras av användare i appen
 Alla inställningar lagras med sharedPreferences under settingsData
 * **In- och utdata**: \
 •	kol_change, Om ändring har skett i "antal kolumner" eller "visa scrollbar" ska detta skickas med när aktiviteten avslutas\
 •	fromBrowse, Hanterar om användaren kommer från browseactivity, i så fall begränsas inställningar. Detta gjordes pga att det blev krångel när användaren kommer tillbaka till browse och användaren hade redan filterarat i listan som ska visas
+
 * **Hanterar inställningar**: \
 •	hoppa till vald region, lagras i String, "jump_to_region_position" och "jump_to_region" \
 •	hoppa till aktuell månad, lagras i boolean, "jump_to_month" \
